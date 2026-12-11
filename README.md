@@ -316,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Peddireddy2005/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Peddireddy2005/leetcode/tree/master/0088-merge-sorted-array) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Peddireddy2005/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0876-middle-of-the-linked-list](https://github.com/Peddireddy2005/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/Peddireddy2005/leetcode/tree/master/1768-merge-strings-alternately) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Peddireddy2005/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Euclidean Algorithm
@@ -355,4 +356,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Peddireddy2005/leetcode/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/Peddireddy2005/leetcode/tree/master/0078-subsets) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/Peddireddy2005/leetcode/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
