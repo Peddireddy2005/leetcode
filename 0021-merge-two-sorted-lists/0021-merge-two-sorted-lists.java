@@ -23,10 +23,7 @@ class Solution {
             }
             curr = curr.next;
         }
-
-        // Attach the remaining nodes
         curr.next = (list1 != null) ? list1 : list2;
-
         return dummy.next;
     }
 }
